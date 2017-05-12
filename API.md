@@ -1,1 +1,1 @@
-Welcome to the ESFM wiki!
+Welcome!
